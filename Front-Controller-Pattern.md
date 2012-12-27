@@ -119,14 +119,14 @@ public static function Dispatcher(){
 }
 ```
 
-This will look for /includes/controller/page/home.class.php if index.php is accessed with no parameters. If a controller is passed without an action - it will default to index.class.php
+This will look for /includes/controller/page/home.class.php if index.php is accessed with no parameters. If a controller is passed without an action - it will default to /includes/controller/.../index.class.php
 
 Finally, if it can't find a panel to load, it will try to load /includes/controller/error/notfound.class.php
 
 ## Server setup
 Create/modify your .htaccess file:
 
-`
+```
 DirectoryIndex index.php
 
 RewriteEngine On
@@ -136,7 +136,8 @@ RewriteCond %{REQUEST_FILENAME} !-d
 
 RewriteCond $1 !^(index\.php)
 RewriteRule ^(.*)$ index.php/$1 [L] 
-`
+```
+
 ## Finishing up and moving on
 
 Here is an example of a Home Page panel:
