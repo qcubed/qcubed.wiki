@@ -123,7 +123,8 @@ This will look for "/includes/controller/page/home.class.php" if "/index.php" is
 
 Finally, if it can't find a panel to load, it will try to load "/includes/controller/error/notfound.class.php"
 
-## Server setup
+## Server Setup
+
 Create/modify your .htaccess file:
 
 ```
@@ -138,7 +139,7 @@ RewriteCond $1 !^(index\.php)
 RewriteRule ^(.*)$ index.php/$1 [L] 
 ```
 
-## Finishing up and moving on
+## Finishing Up
 
 Here is an example of a Home Page panel:
 
