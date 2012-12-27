@@ -1,8 +1,8 @@
 QCubed is an MVC-based framework. Out of the box, it is set up to use multiple controllers. Using Apache .htaccess and some simple conventions, we can route through a front controller making for clean URLs and a more structured application.
 
-## The front controller
+## The Front Controller
 
-The first place to start is index.php, we will need to set it up to be the front controller. 
+The first place to start is "/index.php", we will need to set it up to be the front controller. 
 
 ```php
 <?php
@@ -33,11 +33,11 @@ MyApp::Run('MyApp', __VIEW__.'/default.tpl.php');
 ?>
 ```
 
-In order for this to work, we need to do a couple of things. There is a call to QApplication::Dispatcher() which doesn't exist, and we use `__VIEW__` which isn't defined. QCubed is pretty flexible, but for purpose of this tutorial I will use /includes/controller to hold my QPanels and /includes/view to hold my templates. I define the `__VIEW__` global in /includes/configuration/configuration.inc.php:
+In order for this to work, we need to do a couple of things. There is a call to `QApplication::Dispatcher()` which doesn't exist, and we use `__VIEW__` which isn't defined. QCubed is pretty flexible, but for the purpose of this tutorial I will use "/includes/controller" to hold my QPanels and "/includes/view" to hold my templates. I define the `__VIEW__` global in "/includes/configuration/configuration.inc.php":
 
 `define('__VIEW__', __INCLUDES__.'/view');`
 
-The front controller is a QForm, in this example its template is at /includes/view/default.tpl.php and looks like this:
+The front controller is a QForm, in this example its template is at "/includes/view/default.tpl.php" and looks like this:
 
 ```php
 <!doctype html>
@@ -57,9 +57,9 @@ The front controller is a QForm, in this example its template is at /includes/vi
 
 ## Dispatching
 
-The dispatcher method is going to be what loads our main panel, our 'page.' It is determined by QApplication::PathInfo() and takes advantage of PHP5 autoloading.
+The dispatcher method is going to be what loads our main panel, our 'page.' It is determined by `QApplication::PathInfo()` and takes advantage of PHP5 autoloading.
 
-For autoloading, in /includes/configuration/prepend.inc.php, modify the Autoload function:
+For autoloading, in "/includes/configuration/prepend.inc.php", modify the Autoload function:
 
 ```php
 public static function Autoload($strClassName) {
@@ -76,7 +76,7 @@ public static function Autoload($strClassName) {
 }
 ```
 
-This will tell the application to look for controller panels in /includes/controller/ and they will follow a pattern - a class name that looks like "ControllerAction" to "/controller/action" - so in order to load PageHome the panel is at /includes/controller/page/home.class.php
+This will tell the application to look for controller panels in /includes/controller/ and that they will follow a pattern - a class name which looks like `ControllerAction` should be at "/controller/action.class.php" - so in order to load `PageHome` the panel is at "/includes/controller/page/home.class.php"
 
 The dispatcher method also goes into prepend.inc.php, after the comment where it says 'add global functions':
 
@@ -119,9 +119,9 @@ public static function Dispatcher(){
 }
 ```
 
-This will look for /includes/controller/page/home.class.php if index.php is accessed with no parameters. If a controller is passed without an action - it will default to /includes/controller/.../index.class.php
+This will look for "/includes/controller/page/home.class.php" if "/index.php" is accessed with no parameters. If a controller is passed without an action - it will default to "/includes/controller/.../index.class.php"
 
-Finally, if it can't find a panel to load, it will try to load /includes/controller/error/notfound.class.php
+Finally, if it can't find a panel to load, it will try to load "/includes/controller/error/notfound.class.php"
 
 ## Server setup
 Create/modify your .htaccess file:
