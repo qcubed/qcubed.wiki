@@ -171,4 +171,4 @@ Home page template `__VIEW__ . '/page/home.tpl.php'`:
 
 You should now be able to expand on this, by adding some properties to the front controller and rendering header/footer separately or whatever you can think of. The panel drafts work pretty well under this method - just copy/paste for the most part.
 
-This is based in part on a tutorial from Shahways Romani started here - http://www.qcodo.com/forums/forum.php/2/3236/
+This is based on a tutorial from Shahways Romani - http://www.qcodo.com/forums/forum.php/2/3236/
