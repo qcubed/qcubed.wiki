@@ -6,7 +6,7 @@ Some tutorials that will help you get started with QCubed:
 
 * [QCubed Quickstart Guide for Qcubed Old Version 1.0 (PDF)](http://www.qcu.be/files/qcubed_quickstart_v1_0_rev_c_0.pdf)
 
-* [Using a Front Controller pattern](Front-Controller-Pattern)
+* [[Using a Front Controller pattern|Front Controller Pattern]]
 
 ## Examples Site
 
