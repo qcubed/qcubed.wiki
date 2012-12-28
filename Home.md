@@ -4,7 +4,9 @@ Some tutorials that will help you get started with QCubed:
 
 * [Ch02-CH08 Code for RAPID APPLICATION DEVELOPMENT WITH QCUBED -courtesy of gianni rossini (RAR)](http://digidownload.libero.it/magiainformatica/doc_qcubed/qcubed_quick_start_guide_chap2-chap8.rar)
 
-* [QCubed Quickstart Guide for Qcubed Old Version 1.0 (PDF)](http://www.qcu.be/files/qcubed_quickstart_v1_0_rev_c_0.pdf) 
+* [QCubed Quickstart Guide for Qcubed Old Version 1.0 (PDF)](http://www.qcu.be/files/qcubed_quickstart_v1_0_rev_c_0.pdf)
+
+* [Using a Front Controller pattern](Front Controller Pattern)
 
 ## Examples Site
 
