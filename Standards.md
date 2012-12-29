@@ -12,6 +12,9 @@ For these reasons, we should use strict coding standards for all code, including
 ## General Coding
 Use a single tab for indentation (no spaces please)
 
+Linebreaks are Unix style "\n".
+
+## PHP
 No all-uppercase abbreviations. For example, `GetHTMLStatic()` is incorrect. Instead, use `GetHtmlStatic()`.
 
 PHP code must always be delimited by the full-form, standard PHP tags `<?php ... ?>`
@@ -37,7 +40,7 @@ $arrStuff = array();
 * lbl = QLabel
 * ctl = QControl (Generic control)
 
-## Global variables
+### Global variables
 
 Global Constants will be in all uppercase notation.
 
@@ -46,7 +49,7 @@ define('SERVER_INSTANCE', 'dev');
 define('__PREPEND_INCLUDED__', 1);
 ```
 
-## Classes
+### Classes
 PHP files that are a single class should have the extension .class.php
 
 Class names are super-camel cased
@@ -60,7 +63,7 @@ $objAsset = new Asset();
 $objAsset->AssetId = 42;
 ```
 
-## Documentation and Comments
+### Documentation and Comments
 We use PHPDoc to generate API documentation from the code comments, please thoroughly comment the *why* and not the *what*.
 
 For private variables, use a simple `//` comment for developers.
@@ -95,4 +98,42 @@ public function GenerateAssetCode($intAssetId, $blnAssetFlag = true) {
   ...
   return $strAssetCode;
 }
+```
+## Javascript
+
+### Comments
+Javascript comments should follow the same general guidelines that apply to PHP.
+
+### jQuery
+jQuery is in no-conflict mode. Use `jQuery()`, or `$j()`.
+An alternative is to work in a self-executing function, passing jQuery as $, this method will be more familiar to some.
+```javascript
+(function ($){
+...
+}(jQuery, undefined));
+```
+
+A javascript variable that returns a jQuery collection should begin with $ to indicate chainability
+```javascript
+$divs = jQuery('div');
+$divs.hide();
+```
+
+## HTML
+
+We don't enforce any particular doctype, although the framework itself strives to be HTML5. It should also validate XHTML 1.0 Transitional.
+
+Close all tags. Even self-closing tags. `<hr />`,`<br />`, `<input />`
+
+## CSS
+
+The framework itself should only contain the CSS for the drafts, codegen, examples, error and start page. This should be consistent with the default jQuery UI theme and should be as slim as possible.
+
+Do not over-qualify selectors, use a unique class name whenever possible. In keeping with jQuery UI, namespace with hyphens.
+```css
+/* This is good. */
+.ui-datagrid-row { ... }
+
+/* This is (extremely) over-qualified. */
+body h2.ui-widget-header span { ... }
 ```
