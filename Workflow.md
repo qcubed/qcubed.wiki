@@ -1,0 +1,1 @@
+Having a structured process for code integration and release is crucial to the integrity of this project. We will be outlining the workflow for bug requests and feature releases here.
