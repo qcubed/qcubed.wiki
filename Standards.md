@@ -1,6 +1,10 @@
 ## General Coding
 Use a single tab for indentation (no spaces please)
 
+No all-uppercase abbreviations. For example, `GetHTMLStatic()` is incorrect. Instead, use `GetHtmlStatic()`.
+
+PHP code must always be delimited by the full-form, standard PHP tags `<?php ... ?>`
+
 Private variables are in camel case Hungarian notation
 ```php
 $strHello = "Hello";
@@ -21,10 +25,6 @@ $arrStuff = array();
 * btn = QButton
 * lbl = QLabel
 * ctl = QControl (Generic control)
-
-No all-uppercase abbreviations. For example, `GetHTMLStatic()` is incorrect. Instead, use `GetHtmlStatic()`.
-
-PHP code must always be delimited by the full-form, standard PHP tags `<?php ... ?>`
 
 ## Global variables
 
