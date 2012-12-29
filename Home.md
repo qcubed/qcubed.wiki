@@ -12,4 +12,9 @@ Some tutorials that will help you get started with QCubed:
 
 The [QCubed Examples site](http://examples.qcu.be) is running all the examples for the most recent QCubed version.
 
+## Contributing to QCubed
+We are a community-driven PHP framework and welcome your input. Please read through the workflow and standards to learn how to be a better contributor.
+* [[Development Workflow|Workflow]]
+* [[Coding Standards|Standards]]
+
 ## We are currently working to migrate content.
