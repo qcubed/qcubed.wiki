@@ -1,4 +1,4 @@
-Having a structured process for code integration and release is crucial to the integrity of this project. We will be outlining the workflow for bug requests and feature releases here.
+Having a structured process for code integration and release is crucial to the integrity of this project. We will be outlining the workflow for bug requests and feature releases here. **This is currently a work in progress and has not been adopted yet.**
 
 ## Permanent / Semi-permanent Branches
 There will really only be two permanent branches and they are master and bugfix. Master will always be the current release and bugfix will always be stable (tested) bugfixes. There will also from time to time be a 'release' branch that we will use to create the next release.
