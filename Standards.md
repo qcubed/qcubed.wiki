@@ -1,3 +1,14 @@
+## Introduction
+
+There are several good reasons to have strict coding standards for a web development project. They include:
+
+* Standards enforce consistency
+* Any programmer can easily read the code
+* New programmers can ramp up quickly
+* Programmers make fewer mistakes
+
+For these reasons, we should use strict coding standards for all code, including CSS, HTML, Javascript, and PHP. Keep in mind, this is a working document. If for any reason a member of the team has a problem with the standard, we should discuss and possibly revamp the requirement.
+
 ## General Coding
 Use a single tab for indentation (no spaces please)
 
