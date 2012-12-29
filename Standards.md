@@ -14,6 +14,22 @@ Use a single tab for indentation (no spaces please)
 
 Linebreaks are Unix style "\n".
 
+Utilize the traditional UNIX style of including the opening brace on the same line as the expression, with the closing brace on it's own line.
+```php
+if ($intAssetId == 123) {
+  ...
+}
+
+switch ($blnAssetFlag) {
+  case true:
+    ...
+    break;
+  case false:
+    ...
+    break;
+}
+```
+
 ## PHP
 No all-uppercase abbreviations. For example, `GetHTMLStatic()` is incorrect. Instead, use `GetHtmlStatic()`.
 
