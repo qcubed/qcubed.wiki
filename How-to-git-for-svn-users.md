@@ -15,11 +15,15 @@ This HOWTO page is for old-school subversion guys (like me) who trying to contri
 
     git pull git@github.com:qcubed/framework.git feature-YYY
 
-2. Do not forget to go to your master before you make your own branch:
+2. Do not forget to go to your master before you make your own feature- branch and to the bugfix for you own bug- branch:
 
     git checkout master
 
     git checkout -b feature-MyFeature
+
+    git checkout bugfix
+
+    git checkout -b bug-MyBugFix
 
 3. If you have merged some code to your master branch you can revert it with:
 
