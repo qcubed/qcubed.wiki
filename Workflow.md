@@ -46,8 +46,41 @@ When enough features are ready for release, a release branch is created. This sh
 ## Community contributions
 We encourage everyone that wants to contribute to do so. Anyone can fork the framework and submit pull requests to the `community` branch. These requests will be reviewed by core contributors and (if up to [[standards|Standards]]) applied as features or bugfixes accordingly. If you would like to contribute to QCubed, the following steps will help ensure that your contribution is included in the next release:
 
-1. **[Fork the framework repo](https://help.github.com/articles/fork-a-repo).**
-2. **Create your feature** Please make sure your feature is well-documented and follows the [[standards|Standards]].
-3. **Place your feature the appropriate branch and [Create a pull request](https://help.github.com/articles/creating-a-pull-request).** If you're introducing a new feature that doesn't have an existing upstream feature branch, place your feature in `community`. This branch is where all contributions made from non-core contributors go to be processed for inclusion into a release. You can do the actual development in any branch you want, but when you make your pull request, your commit needs to be from your `community` branch to the upstream (qcubed) `community` branch. If the feature you're contributing to has its own feature branch already, you can make your pull request to that branch.
+1. **[Fork the framework repo](https://help.github.com/articles/fork-a-repo).** Clone your fork to your local machine with the command
+`git clone git@github.com:myUserName/framework.git`. **Note that a clone only pulls the master branch initially.** This clone
+automatically sets up a "remote" for your github fork called "origin" (hence the git push **origin** branchname command).
+
+2. **Set up your "upstream" remote**. Since we're on distributed version control, we can have multiple remote repositories
+at once. This is key to using github (and git in general). You can name this remote anything you want, but convention dictates
+naming this "upstream". Do this with the following command: `git remote add upstream https://github.com/qcubed/framework.git`.
+ * Notice that to clone your fork you used git@github.com:qcubed..., but to set your upstream you used https://github.com/qcubed...
+ This is because the "upstream" is read-only. Even if you have write access to qcubed/framework, I highly recommend using the https:// protocol
+ to avoid accidentally pushing to the upstream framework.
+
+3. **Grab all of the branches you need from upstream and update your fork**. There are 3 permanent branches (`master` which
+you already have,`bugfix` and `community`). I say to grab them from upstream instead of your fork because you can easily update
+your fork if you grab them from the upstream first. If you literally just finished forking, this is probably not an issue, but
+practice makes perfect. Steps for this are:
+ * Make sure you're on `master` (`git checkout master`) and create the branch locally: `git checkout -b branchname`. If it says you already have that branch, don't panic, just take off
+ the -b and try again (-b means "create this as a fresh branch off of the branch that I'm currently on).
+ * Pull the branch from the "upstream" repo: `git pull upstream branchname`. This will bring your local branch totally up-to-date with
+ the upstream repo.
+ * If you received any updates, push them to your fork: `git push origin branchname`.
+ * Switch back to `master` branch locally and repeat for the any other branches you want to pull locally.
+
+4. **Check for an existing feature branch to work on and pull it locally.** If the branch already exists, follow the instructions
+in the previous step and replace "branchname" with the name of the feature branch. If the feature you're working on doesn't already exist,
+put it in the `community` branch.
+
+5. **Write some code** Please make sure your code is documented and follows the [[standards|Standards]]. When you are finished writing:
+ * Make your local commit as usual.
+ * You need to make sure you're still in sync with the `upstream` repo before submitting a pull request. Do this with: `git pull upstream branchname` where
+`branchname` is the name of the branch you're on.
+ * Push your code to your `origin` repository: `git push origin branchname` where `branchname` is the name of the branch you're on.
+
+6. **[Create a pull request](https://help.github.com/articles/creating-a-pull-request).** Make sure you make your pull request to the proper branch. If you're
+contributing to the `community` branch, make sure your pull request is going to the `community` branch on qcubed/framework. Same idea for feature branches or bugfixes.
+Pull requests made to the wrong branch may still be merged in, but repeated pull requests to the wrong branch from the same user will be rejected with a 
+request to resubmit to the correct branch.
 
 More to come
