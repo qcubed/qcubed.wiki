@@ -12,6 +12,7 @@ The [QCubed Examples site](http://examples.qcu.be) is running all the examples f
 
 ## Contributing to QCubed
 We are a community-driven PHP framework and welcome your input. Please read through the workflow and standards to learn how to be a better contributor.
+* [[How to git for svn users|how-to-git-for-svn-users]]
 * [[Development Workflow|Workflow]]
 * [[Coding Standards|Standards]]
 
