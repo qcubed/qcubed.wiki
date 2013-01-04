@@ -44,6 +44,8 @@ Where a5c1da92097ff067849221b5556ac90d2cf4d798 is an example of a commit where y
     `git reset --hard HEAD^` (reverts to 1 commit before the latest commit)
     `git reset --hard HEAD~5` (reverts back 5 commits)
 
-gitk is also good for doing this sort of thing. [This article](http://lostechies.com/joshuaflanagan/2010/09/03/use-gitk-to-understand-git/) explains how to make life easier using gitk and is written
+gitk is also good for doing this sort of thing. It is a GUI util that gives you a visual overview of everything that is happening
+with the repository. It shows you what branches point to what commits, gives you diffs for each commit, shows commit messages,
+and does a lot of other really handy stuff. [This article](http://lostechies.com/joshuaflanagan/2010/09/03/use-gitk-to-understand-git/) explains how to make life easier using gitk and is written
 by a guy that used it to make the transition from svn to git.
 
