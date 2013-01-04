@@ -19,10 +19,10 @@ Once the feature has passed testing, the branch gets tagged with 'stable-<featur
 
 #### Naming Conventions
 * **Branch**
-** feature-<feature-name> [to be deleted after stable release]
+ * feature-<feature-name> [to be deleted after stable release]
 * **Tag**
-** test-<feature-name> [ready for testing] [lightweight-tag]
-** stable-<feature-name> [ready to be merged into a release branch] [lightweight-tag]
+ * test-<feature-name> [ready for testing] [lightweight-tag]
+ * stable-<feature-name> [ready to be merged into a release branch] [lightweight-tag]
 
 ### Bugs
 Bug fixes will be slightly different from releases. A bugfix branch will be created from an issue. A branch will be cut off of master by the developer and it will be named 'bug-<issue number>'. Once the branch is unit tested and ready for testing by others, it is tagged as 'test-<issue number>'. The branch is then pushed to github with the new tag. The developer then updates the issue stating that it's ready to be tested.
@@ -31,19 +31,19 @@ Once the fix has passed testing, the branch gets tagged with 'stable-<issue numb
 
 #### Naming Conventions
 * **Branch**
-** bugfix [permnaent]
-** bug-<issue-number> [to be deleted after stable release]
+ * bugfix [permnaent]
+ * bug-<issue-number> [to be deleted after stable release]
 * **Tags**
-** test-<issue-number> [ready for testing] [lightweight-tag]
-** stable-<issue-number> [ready for integration into permanent bugfix branch] [lightweight-tag]
+ * test-<issue-number> [ready for testing] [lightweight-tag]
+ * stable-<issue-number> [ready for integration into permanent bugfix branch] [lightweight-tag]
 
 ## Releases
 When enough features are ready for release, a release branch is created. This should always be tied to a milestone and any features going into that release should be listed as an 'enhancement' issue under that milestone. Any bugfixes intended to go into this release can be listed in the milestone as well. Once all the features are pulled in, tested and tagged, the release branch is then merged into master.
 
 ### Naming Conventions
 * **Branch**
-** rc-<release-number> [to be archived after 'bake-in' period of merge into master]
+ * rc-<release-number> [to be archived after 'bake-in' period of merge into master]
 * **Tags**
-** stable-<release-number> [Last thing that happens before merge into master] [full-tag]
+ * stable-<release-number> [Last thing that happens before merge into master] [full-tag]
 
 More to come
