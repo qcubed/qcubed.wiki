@@ -61,16 +61,17 @@ naming this "upstream". Do this with the following command: `git remote add upst
 you already have,`bugfix` and `community`). I say to grab them from upstream instead of your fork because you can easily update
 your fork if you grab them from the upstream first. If you literally just finished forking, this is probably not an issue, but
 practice makes perfect. Steps for this are:
- * Make sure you're on `master` (`git checkout master`) and create the branch locally: `git checkout -b branchname`. If it says you already have that branch, don't panic, just take off
+ * Make sure you're on `master` (you can find out what branch you're on at any time by typing `git branch` into the terminal.) and create the branch locally: `git checkout -b branchname`. If it says you already have that branch, don't panic, just take off
  the -b and try again (-b means "create this as a fresh branch off of the branch that I'm currently on).
  * Pull the branch from the "upstream" repo: `git pull upstream branchname`. This will bring your local branch totally up-to-date with
  the upstream repo.
  * If you received any updates, push them to your fork: `git push origin branchname`.
  * Switch back to `master` branch locally and repeat for the any other branches you want to pull locally.
 
-4. **Check for an existing feature branch to work on and pull it locally.** If the branch already exists, follow the instructions
-in the previous step and replace "branchname" with the name of the feature branch. If the feature you're working on doesn't already exist,
-put it in the `community` branch.
+4. **Check for an existing feature branch to work on and pull it locally.** If you would like to do this in the terminal as well, you can with:
+`git branch -a`. Doing this will list all branches locally as well as all remote branches in the format `remoteName/branchName`. 
+If the branch already exists, follow the instructions in the previous step and replace "branchname" with the name of the feature
+branch. If the feature you're working on doesn't already exist as a branch, put it in the `community` branch.
 
 5. **Write some code** Please make sure your code is documented and follows the [[standards|Standards]]. When you are finished writing:
  * Make your local commit as usual.
