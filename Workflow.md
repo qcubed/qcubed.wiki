@@ -47,7 +47,7 @@ When enough features are ready for release, a release branch is created. This sh
  * `stable-{release-number}` [Last thing that happens before merge into master] [annotated tag]
 
 ## Community contributions
-We encourage everyone that wants to contribute to do so. Anyone can fork the framework and submit pull requests to the `community` branch. These requests will be reviewed by core contributors and (if up to [[standards|Standards]]) applied as features or bugfixes accordingly. If you would like to contribute to QCubed, the following steps will help ensure that your contribution is included in the next release:
+We encourage everyone that wants to contribute to do so. Anyone can fork the framework and submit pull requests to a feature branch or bugfix branch. These requests will be reviewed by core contributors and (if up to [[standards|Standards]]) applied as features or bugfixes accordingly. If you would like to contribute to QCubed, the following steps will help ensure that your contribution is included in the next release:
 
 1. **[Fork the framework repo](https://help.github.com/articles/fork-a-repo).** Clone your fork to your local machine with the command
 `git clone git@github.com:myUserName/framework.git`. **Note that a clone only pulls the master branch initially.** This clone
@@ -63,7 +63,7 @@ naming this "upstream". Do this with the following command: `git remote add upst
 1. **Check for an existing feature branch to work on and pull it locally.** If you would like to do this in the terminal as well, you can with:
 `git branch -a`. Doing this will list all branches locally as well as all remote branches in the format `remoteName/branchName`. Pull feature branches from "upstream":
 
-* Make sure you're on `master` locally (you can find out what branch you're on at any time by typing `git branch` into the terminal.) and create the branch: `git checkout -b branchname` (following the conventions outlined above). If it says you already have that branch, don't panic, just take off
+ * Make sure you're on `master` locally (you can find out what branch you're on at any time by typing `git branch` into the terminal.) and create the branch: `git checkout -b branchname` (following the conventions outlined above). If it says you already have that branch, don't panic, just take off
  the -b and try again (-b means "create this as a fresh branch off of the branch that I'm currently on).
  * Pull the branch from your fork: `git pull upstream branchname` (where "branchname" is the name of the branch you are pulling). This will bring your local branch totally up-to-date with everyone else.
 
@@ -83,5 +83,7 @@ naming this "upstream". Do this with the following command: `git remote add upst
 contributing to a feature branch, make sure your pull request is going to the same feature branch on qcubed/framework. Same idea for bugfixes.
 Pull requests made to the wrong branch may still be merged in, but repeated pull requests to the wrong branch from the same user will be rejected with a 
 request to resubmit to the correct branch.
+
+If there is no feature branch or bugfix branch for your code, just request one! Open an issue on the proper repo and attach an 'enhancement' tag for a feature or a 'bug' tag for a bugfix and describe the changes you're proposing. One of the core contributors will quickly review your request and make you a branch asap.
 
 More to come
