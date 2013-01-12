@@ -109,6 +109,6 @@ For features that don't have an existing branch (usually these features will be 
 * If you had to stash changes before you switched to master, switch back to the branch you were originally in and type `git stash apply`. This will put back any changes you had stashed.
 
 ### Features with an existing feature branch
-Features that have an existing branch are easy to merge. After reviewing the change locally and making sure the request is set to go to the correct branch, you should be able to just click the big green "auto-merge" button.
+Features that have an existing branch are easy to merge. After reviewing the change locally and making sure the request is set to go to the correct branch, you should be able to just click the big green "auto-merge" button. If that button is not green or has a warning and the request is going to the correct branch, you need to investigate why git is telling you there may be a conflict. If you're not sure what to do, open an issue and ask. Do not merge features into the repo if you aren't sure that they're getting merged correctly.
 
 More to come
