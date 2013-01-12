@@ -99,8 +99,8 @@ For features that don't have an existing branch (usually these features will be 
  * `git://github.com/jamescmunro/framework.git` is the _read-only_ address of my fork
 * create a new branch locally __off of master__ `git checkout -b f-travis`
  * the `-b` flag means "new branch"
-* pull in the newly added fork `git merge jamescmunro f-travis`
- * `git merge` ... self explanatory
+* pull in the newly added fork `git pull jamescmunro f-travis`
+ * `git pull` ... pull from a remote repository
  * `jamescmunro` is the name of the remote you added earlier
  * 'f-travis' is the branch of my remote you want to merge
 * push the branch to qcubed/framework `git push upstream f-travis` (this assumes that you've named your remote for qcubed/framework as `upstream` - use whatever name you used to set your upstream remote)
