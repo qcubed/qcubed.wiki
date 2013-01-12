@@ -86,4 +86,29 @@ request to resubmit to the correct branch.
 
 If there is no feature branch or bugfix branch for your code, just request one! Open an issue on the proper repo and attach an 'enhancement' tag for a feature or a 'bug' tag for a bugfix and describe the changes you're proposing. One of the core contributors will quickly review your request and make you a branch asap.
 
+## Merging a merge request
+As a core contributor, you may have to handle merge requests from time to time. There are 2 main types of merge requests we will receive - features (or bugs) that require a new branch and features that already have a feature branch. We will cover instructions for both methods here.
+
+### Features that require a new branch
+For features that don't have an existing branch (usually these features will be requested to merge into `master`. It is very important that __you never merge anything directly into master__), follow these steps:
+
+* On your local machine, switch to `master`
+ * If you have uncommitted changes on your current branch, git may ask you to commit or stash them before switching branches. You can do this by simply typing `git stash` or by committing the changes if they're ready.
+* Add a remote for the fork of the developer that is making the request `git remote add jamescmunro git://github.com/jamescmunro/framework.git`
+ * `git remote add jamescmunro` - add a remote named jamescmunro
+ * `git://github.com/jamescmunro/framework.git` is the _read-only_ address of my fork
+* create a new branch locally __off of master__ `git checkout -b f-travis`
+ * the `-b` flag means "new branch"
+* pull in the newly added fork `git merge jamescmunro f-travis`
+ * `git merge` ... self explanatory
+ * `jamescmunro` is the name of the remote you added earlier
+ * 'f-travis' is the branch of my remote you want to merge
+* push the branch to qcubed/framework `git push upstream f-travis` (this assumes that you've named your remote for qcubed/framework as `upstream` - use whatever name you used to set your upstream remote)
+ * If you haven't set up your upstream remote, do it with `git remote add upstream git@github.com:qcubed/framework.git'
+ * If you aren't sure what name you gave the remote, you can do a `git remote` to see the names of all of your remotes.
+* If you had to stash changes before you switched to master, switch back to the branch you were originally in and type `git stash apply`. This will put back any changes you had stashed.
+
+### Features with an existing feature branch
+Features that have an existing branch are easy to merge. After reviewing the change locally and making sure the request is set to go to the correct branch, you should be able to just click the big green "auto-merge" button.
+
 More to come
