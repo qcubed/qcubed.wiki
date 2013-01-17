@@ -18,4 +18,4 @@ We are a community-driven PHP framework and welcome your input. Please read thro
 
 >Wanted to drop a message in here thanking everyone for their efforts, we have a lot to iron out still, but we are definitely moving forward. With the transition to Github, we can return our focus to the framework itself rather than all the infrastructure around it. The community drives QCubed forward, and we thank you for your contributions.
 
-## We are currently working to migrate content.
+## We are currently working to [migrate content](http://trac.qcu.be/projects/qcubed).
