@@ -8,7 +8,8 @@ CREATE TABLE `Location` (
   `state` int(10) unsigned NOT NULL,
   `zip` varchar(10) DEFAULT NULL,
   PRIMARY KEY (`id`),
-  KEY `state` (`state`)
+  KEY `state` (`state`),
+  CONSTRAINT `state_fk` FOREIGN KEY (`state`) REFERENCES `State_type` (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 ```
 Or individual parameters for `$strAddress`,`$strCity`,`$intState`,`$strZip`.
