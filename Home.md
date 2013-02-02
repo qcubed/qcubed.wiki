@@ -6,6 +6,8 @@ Some tutorials that will help you get started with QCubed:
 
 * [[Using a Front Controller pattern|Front Controller Pattern]]
 
+* [[Building a custom control|Building a custom control]]
+
 ## Examples Site
 
 The [QCubed Examples site](http://examples.qcu.be) is running all the examples for the most recent QCubed version.
