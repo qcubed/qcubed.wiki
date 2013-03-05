@@ -86,27 +86,49 @@ If there is no feature branch or bugfix branch for your code, just request one! 
 ## Merging a merge request
 As a core contributor, you may have to handle merge requests from time to time. There are 2 main types of merge requests we will receive - features (or bugs) that require a new branch and features that already have a feature branch. We will cover instructions for both methods here.
 
+### Prepare a Core Contributor's working copy
+Even if you are a Core Contributor, it is a must to not mix things. You should have two working copies installed: the first one is for ordinal work on your own features or bug-fixes - it's setup is covered in a section of "Community contributions", and the second one for doing merges to the main qcubed repository. These two must be separated to not having the write access to the main qcubed repository from the working copy of your own fork.
+
+In order to prepare the second working copy for merges, do the following: clone the qcubed repo to your local machine with the command
+`git clone git@github.com:qcubed/framework.git`. **Note that a clone only pulls the master branch initially.** This clone automatically sets up a "remote" for the main qcubed repository named "origin" (hence the git push **origin** branchname command).
+
+That is all. Now you can use this main working copy to do the merging.
+
 ### Features that require a new branch
 For features that don't have an existing branch (usually these features will be requested to merge into `master`. It is very important that __you never merge anything directly into master__), follow these steps:
 
-* On your local machine, switch to `master`: `git checkout master`
+* On your main qcubed working copy, switch to `master`: `git checkout master`
  * If you have uncommitted changes on your current branch, git may ask you to commit or stash them before switching branches. You can do this by simply typing `git stash` or by committing the changes if they're ready.
-* Add a remote for the fork of the developer that is making the request: `git remote add jamescmunro https://github.com/jamescmunro/framework.git` Note the https:// protocol usage.
- * `git remote add jamescmunro` - add a remote named jamescmunro
- * `https://github.com/jamescmunro/framework.git` is the _read-only_ address of my fork
-* create a new branch locally __off of master__ `git checkout -b f-travis`
+* Create a new branch locally __off of master__: `git checkout -b branchname`
  * the `-b` flag means "new branch"
-* pull in the newly added fork `git pull jamescmunro f-travis`
- * `git pull` ... pull from a remote repository
- * `jamescmunro` is the name of the remote you added earlier
- * `f-travis` is the branch of my remote you want to merge
-* push the branch to qcubed/framework `git push upstream f-travis`
-  * this assumes that you've named your remote for qcubed/framework as `upstream` - use whatever name you used to set your upstream remote
- * If you haven't set up your upstream remote, do it with `git remote add upstream git@github.com:qcubed/framework.git'
- * If you aren't sure what name you gave the remote, you can do a `git remote` to see the names of all of your remotes.
+* Push the branch to qcubed/framework `git push origin branchname`
 * If you had to stash changes before you switched to master, switch back to the branch you were originally in and type `git stash apply`. This will put back any changes you had stashed.
+
+Now the main qcubed repository has the branch named `branchname`. Contributors can use it to target their pull requests to.
 
 ### Features with an existing feature branch
 Features that have an existing branch are easy to merge. After reviewing the change locally and making sure the request is set to go to the correct branch, you should be able to just click the big green "auto-merge" button. If that button is not green or has a warning and the request is going to the correct branch, you need to investigate why git is telling you there may be a conflict. If you're not sure what to do, open an issue and ask. Do not merge features into the repo if you aren't sure that they're getting merged correctly.
+
+### Do the merge/review changes
+We assume here that the pull request already has a branch on the main qcubed repository. If not, follow the section named "Features that require a new branch" above.
+
+In order to review changes provided in the pull request, follow these steps:
+
+* On your main qcubed working copy, switch to the branch in question `branchname`: `git checkout branchname`
+ * If you have uncommitted changes on your current branch, git may ask you to commit or stash them before switching branches. You can do this by simply typing `git stash` or by committing the changes if they're ready.
+* Make sure your working copy is fresh: `git pull origin branchname`
+* Make sure the `brachname` is up to date with the `master`: `git pull origin master`
+ * If any changes were pulled in, push them before do anything else: `git push origin branchname`
+* Add a remote for the fork of the developer that is making the request: `git remote add jamescmunro https://github.com/jamescmunro/framework.git` Note the https:// protocol usage.
+ * `git remote add jamescmunro` - add a remote named jamescmunro
+ * `https://github.com/jamescmunro/framework.git` is the _read-only_ address of my fork
+* Pull in the newly added fork: `git pull jamescmunro branchname`
+ * `git pull` ... pull from a remote repository
+ * `jamescmunro` is the name of the remote you added earlier
+ * `branchname` is the branch of the remote you want to merge
+* __Review and test the code__
+* Push the changes to qcubed/framework `git push origin branchname`
+* Remove a remote for the fork of the developer that is making the request: `git remote rm jamescmunro`
+* If you had to stash changes before you switched to master, switch back to the branch you were originally in and type `git stash apply`. This will put back any changes you had stashed.
 
 More to come
