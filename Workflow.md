@@ -63,26 +63,23 @@ naming this "upstream". Do this with the following command: `git remote add upst
 1. **Check for an existing feature branch to work on and pull it locally.** If you would like to do this in the terminal as well, you can with:
 `git branch -a`. Doing this will list all branches locally as well as all remote branches in the format `remoteName/branchName`. Pull feature branches from "upstream":
 
- * Make sure you're on `master` locally (you can find out what branch you're on at any time by typing `git branch` into the terminal.) and create the branch: `git checkout -b branchname` (following the conventions outlined above). If it says you already have that branch, don't panic, just take off
- the -b and try again (-b means "create this as a fresh branch off of the branch that I'm currently on).
+ * Make sure you're on `master` locally `git checkout master` (you can find out what branch you're on at any time by typing `git branch` into the terminal.) and create the branch: `git checkout -b branchname` (following the conventions outlined above). If it says you already have that branch, don't panic, just take off the -b and try again (-b means "create this as a fresh branch off of the branch that I'm currently on).
  * Pull the branch from your fork: `git pull upstream branchname` (where "branchname" is the name of the branch you are pulling). This will bring your local branch totally up-to-date with everyone else.
 
 1. **Write some code** Please make sure your code is documented and follows the [[standards|Standards]]. When you are finished writing:
- * Make your local commit as usual.
- * Push updates to your fork as necessary
- * You need to make sure you're still in sync with the `upstream` repo before submitting a pull request. Do this with: `git pull upstream branchname` where
-`branchname` is the name of the branch you're on.
+ * Make your local commit as usual ([Recording Changes to the Repository](http://git-scm.com/book/en/Git-Basics-Recording-Changes-to-the-Repository)).
+ * Push updates to your fork as necessary `git push origin branchname`
+ * You need to make sure you're still in sync with the `upstream` repo before submitting a pull request. Do this with: `git pull upstream branchname` where `branchname` is the name of the branch you're on.
  * You also need to make sure your branch has any bugfixes that may have gone into `master` since your branch was cut. Do this by:
-  * switch to `master`
-  * pull `master` from "upstream"
-  * switch back to your feature branch
-  * merge in master
+  * switch to `master`: `git checkout master`
+  * pull `master` from "upstream": `git pull upstream master`
+  * upload any changes to your fork on github: `git push origin master`
+  * switch back to your feature branch: `git checkout branchname`
+  * merge in master: `git pull origin master`
   * Push your code to your `origin` repository (your fork): `git push origin branchname` where `branchname` is the name of the branch you're on.
 
-1. **[Create a pull request](https://help.github.com/articles/creating-a-pull-request).** Make sure you make your pull request to the proper branch. If you're
-contributing to a feature branch, make sure your pull request is going to the same feature branch on qcubed/framework. Same idea for bugfixes.
-Pull requests made to the wrong branch may still be merged in, but repeated pull requests to the wrong branch from the same user will be rejected with a 
-request to resubmit to the correct branch.
+1. **[Create a pull request](https://help.github.com/articles/creating-a-pull-request).** Make sure you make your pull request to the proper branch. If you're contributing to a feature branch, make sure your pull request is going to the same feature branch on qcubed/framework. Same idea for bugfixes.
+Pull requests made to the wrong branch may still be merged in, but repeated pull requests to the wrong branch from the same user will be rejected with a request to resubmit to the correct branch.
 
 If there is no feature branch or bugfix branch for your code, just request one! Open an issue on the proper repo and attach an 'enhancement' tag for a feature or a 'bug' tag for a bugfix and describe the changes you're proposing. One of the core contributors will quickly review your request and make you a branch asap.
 
@@ -92,18 +89,19 @@ As a core contributor, you may have to handle merge requests from time to time. 
 ### Features that require a new branch
 For features that don't have an existing branch (usually these features will be requested to merge into `master`. It is very important that __you never merge anything directly into master__), follow these steps:
 
-* On your local machine, switch to `master`
+* On your local machine, switch to `master`: `git checkout master`
  * If you have uncommitted changes on your current branch, git may ask you to commit or stash them before switching branches. You can do this by simply typing `git stash` or by committing the changes if they're ready.
-* Add a remote for the fork of the developer that is making the request `git remote add jamescmunro git://github.com/jamescmunro/framework.git`
+* Add a remote for the fork of the developer that is making the request: `git remote add jamescmunro https://github.com/jamescmunro/framework.git` Note the https:// protocol usage.
  * `git remote add jamescmunro` - add a remote named jamescmunro
- * `git://github.com/jamescmunro/framework.git` is the _read-only_ address of my fork
+ * `https://github.com/jamescmunro/framework.git` is the _read-only_ address of my fork
 * create a new branch locally __off of master__ `git checkout -b f-travis`
  * the `-b` flag means "new branch"
 * pull in the newly added fork `git pull jamescmunro f-travis`
  * `git pull` ... pull from a remote repository
  * `jamescmunro` is the name of the remote you added earlier
- * 'f-travis' is the branch of my remote you want to merge
-* push the branch to qcubed/framework `git push upstream f-travis` (this assumes that you've named your remote for qcubed/framework as `upstream` - use whatever name you used to set your upstream remote)
+ * `f-travis` is the branch of my remote you want to merge
+* push the branch to qcubed/framework `git push upstream f-travis`
+  * this assumes that you've named your remote for qcubed/framework as `upstream` - use whatever name you used to set your upstream remote
  * If you haven't set up your upstream remote, do it with `git remote add upstream git@github.com:qcubed/framework.git'
  * If you aren't sure what name you gave the remote, you can do a `git remote` to see the names of all of your remotes.
 * If you had to stash changes before you switched to master, switch back to the branch you were originally in and type `git stash apply`. This will put back any changes you had stashed.
