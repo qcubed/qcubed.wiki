@@ -14,39 +14,43 @@ A number of temporary branches are used. Each feature/bug should be contained on
 This workflow's main purpose is to _keep it simple_.
 
 ### Features
-Features should begin as a conversation. An `enhancement` issue is opened against the next available release milestone, and requirements can be hashed out there. A branch will be cut off of master by the developer assigned to the feature named `f-{feature name or issue number}`. If the feature is being worked on by more than one developer, the branch can be pushed to github. Feature branch developers need to keep a close eye on master and merge in any bugfixes that are accepted. This ensures a minimal number of surprises once the feature is merged into an upstream branch.  Once the feature is ready to be tested, we tag the feature as `test-{feature-name or issue number}`. The branch is then pushed to github with the new tag. The developer then creates an issue against the milestone stating that it's ready to be tested.
+Features should begin as a conversation. An `enhancement` issue is opened against the right available release milestone, and requirements can be hashed out there.
 
-Once the feature has passed testing, the branch gets tagged with `stable-{feature name or issue number}`. When enough features are stable, a release branch named `rc-{release-number}` is cut off of `master`. The stable features are merged into this release branch and tested together. Once they pass testing, the branch is tagged `rc-{release number}`. This tag is an annotated tag. This means that it's a tag that doesn't just get deleted - it stays for long term. It is then merged back into master and thus made available for stable download.
+A branch will be cut off of master by the developer assigned to the feature named `feature-{feature name or issue number}` or, simply, `f-{feature name or issue number}`. **Note** that the branch for the feature should not be made in the qcubed repository directly, it should be created in the developer's own fork.
+
+If the feature is being worked on by more than one developer, second developer should fork the repository of the first one, and send pull requests against it.
+
+Feature branch developers need to keep a close eye on master and merge in any bugfixes that are accepted. This ensures a minimal number of surprises once the feature is merged into an upstream branch.
+
+Once the feature is ready to be tested, the pull request is made against the qcubed repository. Make sure that qcubed repository contains the feature with the same name you want to pull in. See the section called "Features that require a new branch" below for more info.
+
+After the pull request is made, the original issue this feature was inspired off should be closed with a comment like this: "The feature is implemented in the pull request #NNN". It is a good practise to mention the feature's issue in a pull request message body also, like this: "This pull request implements the feature #MMM". These comments are shown in both - the feature and the pull request issue pages and simplify the work for qcubed maintainers to work with them, since they become interconnected.
+
+The qcubed maintainer tests the pull request and, if test has passed, merges the pull request to the proper feature branch into the qcubed repository, or, if test has failed, reopens the original feature issue and closes the pull request with an appropriate comment message.
 
 #### Naming Conventions
 * **Branch**
- * `f-{feature-name}` [to be deleted after stable release]
- * `rc-{release-number}` [to be deleted after short "bake-in" period]
-* **Tag**
- * `test-f-{feature-name}` [ready for testing] [lightweight-tag]
- * `stable-f-{feature-name}` [ready to be merged into a release branch] [lightweight-tag]
- * `stable-{release-number} [ready to be merged into master] [annotated tag]
+ * `feature-{feature-name}` or `f-{feature-name}` [to be deleted after stable release]
 
 ### Bugs
-Bug fixes will be slightly different from releases. A bugfix branch will be created from an issue. A branch will be cut off of `master` by the developer and it will be named `b-{issue number}`. Once the branch is unit tested and ready for testing by others, it is tagged as `test-b-{issue number}`. The branch is then pushed to github with the new tag. The developer then updates the issue stating that it's ready to be tested.
+Bug fixes are handled slightly different from releases. A bugfix branch is created from an issue. A branch should be cut off of `master` by the developer with a name in a format `bug-{issue number}` or, simply, `b-{issue number}`. Everything else is the same as in a feature case.
 
-Once the fix has passed testing, the branch gets tagged with `stable-b-{issue number}`. It is then merged into `master`. This is good because users can pull bugfixes as they become stable and merge into their existing instance of qcubed. This also makes it easy for the core contributors because they can easily merge bugfixes into their feature branches and we shouldn't have to worry about merging bugfixes for a release.
+The one important difference: after the pull request for a bugfix is accepted, the resulting 'bug-{issue number}' branch in the qcubed repository is merged into `master` immediately. This is good because users can pull bugfixes as they become stable and merge into their existing instance of qcubed. This also makes it easy for the core contributors because they can easily merge bugfixes into their feature branches and we shouldn't have to worry about merging bugfixes for a release.
 
 #### Naming Conventions
 * **Branch**
- * `b-{issue-number}` [to be deleted after stable release]
-* **Tags**
- * `test-b-{issue-number}` [ready for testing] [lightweight-tag]
- * `stable-b-{issue-number}` [ready for integration into permanent bugfix branch] [lightweight-tag]
+ * `bug-{issue number}` or, simply, `b-{issue number}` [to be deleted after stable release]
 
 ### Releases
-When enough features are ready for release, a release branch is created. This should always be tied to a milestone and any features going into that release should be listed as an 'enhancement' issue under that milestone. Any bugfixes intended to go into this release can be listed in the milestone as well. Once all the features are pulled in, tested and tagged, the release branch is then merged into master.
+When enough features are stable, a release branch named `rc-{x.y.z}` is cut off of `master`. The stable features are merged into this release branch and tested together. Once they pass testing, the branch is tagged `{x.y.z}`. This tag is an annotated tag. This means that it's a tag that doesn't just get deleted - it stays for long term. It is then merged back into master and thus made available for stable download.
+
+The `rc-{x.y.z}` branch should be removed after a certain period of time after the `{x.y.z}` release is adopted.
 
 #### Naming Conventions
 * **Branch**
- * `rc-{release-number}` [to be archived after 'bake-in' period of merge into master]
-* **Tags**
- * `stable-{release-number}` [Last thing that happens before merge into master] [annotated tag]
+ * `rc-{x.y.z}` [to be deleted after 'bake-in' period of merge into master]
+* **Tag**
+ * `{x.y.z}` [Last thing that happens before merge into master] [annotated tag]
 
 ## Community contributions
 We encourage everyone that wants to contribute to do so. Anyone can fork the framework and submit pull requests to a feature branch or bugfix branch. These requests will be reviewed by core contributors and (if up to [[standards|Standards]]) applied as features or bugfixes accordingly. If you would like to contribute to QCubed, the following steps will help ensure that your contribution is included in the next release:
