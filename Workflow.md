@@ -1,12 +1,14 @@
 Having a structured process for code integration and release is crucial to the integrity of this project. We will be outlining the workflow for bug requests and feature releases here. **This is currently a work in progress and has not been adopted yet.**
 
 ## Permanent / Semi-permanent Branches
-The only permanent branch will be `master`. Master is always stable and always supported. Bugfixes and releases merge to this branch.
+The only permanent branch is the `master`. Master is always stable and always supported. Bugfixes and releases merge to this branch.
 
-There will also be long-running release branches. These branches will be created when a feature becomes stable and doesn't have an active release branch to go into. They will be deleted after a certain period of time after the merge to master.
+There will also be long-running feature branches. These branches will be created when a feature becomes stable and doesn't have an active release branch to go into. They will be deleted after a certain period of time after the merge to the proper release branch.
+
+The release branch will be deleted after a certain period of time after the merge to the `master`
 
 ## Temporary branches
-A number of temporary branches will be used. Each feature/bug should be contained on its own branch. Every feature branch should be cut directly off of `master`.
+A number of temporary branches are used. Each feature/bug should be contained on **its own** branch. Every feature or bugfix branch should be cut directly off of `master`. Each temporary branch lives till the moment when the release branch it was merged to is merged to the `master`.
 
 ## General Workflow
 This workflow's main purpose is to _keep it simple_.
