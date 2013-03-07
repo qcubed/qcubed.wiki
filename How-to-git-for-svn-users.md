@@ -1,4 +1,4 @@
-This HOWTO page is for old-school subversion guys (like me) who trying to contribute for qcubed on github with git. It is intended to provide some common knowledge of how to use git in the qcubed workflow context - [Workflow]. We assume that you already have github registration and qcubed framework clone in it.
+This HOWTO page is for old-school subversion guys (like me) who trying to contribute for qcubed on github with git. It is intended to provide some common knowledge of how to use git in the qcubed workflow context - [Workflow](https://github.com/qcubed/framework/wiki/Workflow). We assume that you already have github registration and qcubed framework clone in it.
 
 1. Create a local branch for every qcubed remote branch you are interested in:
 
@@ -15,15 +15,11 @@ This HOWTO page is for old-school subversion guys (like me) who trying to contri
 
     `git pull git@github.com:qcubed/framework.git feature-YYY`
 
-2. Do not forget to go to your master before you make your own feature- branch and to the bugfix for you own bug- branch:
+2. Do not forget to go to your master before you make your own feature- branch:
 
     `git checkout master`
 
     `git checkout -b feature-MyFeature`
-
-    `git checkout bugfix`
-
-    `git checkout -b bug-MyBugFix`
 
 3. If you have merged some code to your master branch you can revert it with:
 
