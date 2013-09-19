@@ -21,6 +21,19 @@ We are a community-driven PHP framework and welcome your input. Please read thro
 * [[Coding Standards|Standards]]
 * [[How to git for svn users|how-to-git-for-svn-users]]
 
+### Report Bugs
+
+Look at the [issues](https://github.com/qcubed/framework/issues). If you find something that hasn't already been reported, create a new issue. Here are some guidelines to use when creating a new issue:
+
+* Use the label 'bug'
+* Be as descriptive as possible, include as much information about how to recreate the bug as possible.
+* Remember we are not all native English speakers, be clear and concise and avoid slang terms or acronyms.
+* Be patient.
+
+### Document Features
+
+Update the [wiki](https://github.com/qcubed/framework/wiki) or fork the framework, update the PHPDoc comment blocks, then make a pull request.
+
 >Wanted to drop a message in here thanking everyone for their efforts, we have a lot to iron out still, but we are definitely moving forward. With the transition to Github, we can return our focus to the framework itself rather than all the infrastructure around it. The community drives QCubed forward, and we thank you for your contributions.
 
 ## We are currently working to [migrate content](http://trac.qcu.be/projects/qcubed).
