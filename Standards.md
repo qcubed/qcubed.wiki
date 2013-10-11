@@ -160,7 +160,7 @@ public function __get($strName, $mixValue) {
 // Class ends
 }
 ```
-* **Commenting Arrays**: PHP is very lenient when it comes to the type of data. This can be good but when trying to determine data type in code, this can get messy. Only the coder can be sure of what he was trying to do with an array. In addition to being very clear in code and following naming conventions, ensure that you have commented array well enough. Ensure that you have documented any array parameters well enough and have put comments inside the code where required. When you are sure about the contents of the first dimension of the array, instead of writing ```array``` in front of ```@var``` or ```@param```, use the data type of the entities in the first dimension of the array. An example should help you get started:
+* **Commenting Arrays**: PHP is very lenient when it comes to the _type_ of data. This can be good but when trying to determine the data type in code, it can get very difficult to understand. Only the coder can be sure of what he was trying to do with an array variable when he used it in code. In addition to being very clear in code and following naming conventions, ensure that you have commented an array variable well enough. Ensure that you have documented any array parameters and variable declarations well enough and have put comments inside the code where required. When you are sure about the contents of the first dimension of the array, instead of writing ```array``` in front of ```@var``` or ```@param```, use the data type of the entities in the first dimension of the array. An example should help you get started:
 ```
 // Assume that we are declaring these variables inside a class (most QCubed code is OO)
 /** @var string[] An array of Names */
@@ -171,6 +171,17 @@ protected $arrControls;
 protected $arrIds;
 /** @var array Contents of this array can be of mixed type */
 protected $arrRandomContents;
+
+public function DoSomething(){
+        foreach($this->arrControls as $ctlQControl) {
+                /*
+                 * PHPDoc comment above for arrControls will help the IDE and 
+                 * other developers here when they try to find about the $ctlQControl
+                 * and $this->$arrControls
+                 */
+                $ctlQControl->Render(false);
+        }
+}
 ```
 
 ## Javascript
