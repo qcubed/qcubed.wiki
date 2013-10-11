@@ -44,6 +44,7 @@ $arrStuff = array();
 ### Common prefixes
 * str = String
 * int = Integer
+* flt = Float
 * obj = Object
 * arr = Array
 * bln = Boolean
@@ -115,6 +116,18 @@ public function GenerateAssetCode($intAssetId, $blnAssetFlag = true) {
   return $strAssetCode;
 }
 ```
+In addition to the above rules, here are a few important points about documentation:
+* **Commenting Properties**: Properties are different from variables of an Object. You read and write variable values as well as property values by using the ```->``` operator for an object. However, properties are not declared anywhere in the class and are accessed using the ```__set``` and ```__get``` magic methods of PHP. When commenting properties for PHPDoc, comment them at the top. Properties that are read-only (ones which are present in the ```__get``` method but are not there in the ```__set``` method) should be declared using ```@property-read``` annotation. For a read-write property, use a ```@property``` annotation. The following example shows the format about how to PHPDoc-comment a property for a class: ```
+/**
+ * RectangleClass
+ * Documentation comment for RectangleClass
+ * 
+ * @property-read float $Area Get the area of a rectangle ($fltVolume = $objRectangle->Area)
+ * @property float $Length Set/Get the Length of a rectangle
+ */
+```
+
+
 ## Javascript
 
 ### Comments
