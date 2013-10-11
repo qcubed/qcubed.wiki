@@ -117,7 +117,8 @@ public function GenerateAssetCode($intAssetId, $blnAssetFlag = true) {
 }
 ```
 In addition to the above rules, here are a few important points about documentation:
-* **Commenting Properties**: Properties are different from variables of an Object. You read and write variable values as well as property values by using the ```->``` operator for an object. However, properties are not declared anywhere in the class and are accessed using the ```__set``` and ```__get``` magic methods of PHP. When commenting properties for PHPDoc, comment them at the top. Properties that are read-only (ones which are present in the ```__get``` method but are not there in the ```__set``` method) should be declared using ```@property-read``` annotation. For a read-write property, use a ```@property``` annotation. The following example shows the format about how to PHPDoc-comment a property for a class: ```
+* **Commenting Properties**: Properties are different from variables of an Object. You read and write variable values as well as property values by using the ```->``` operator for an object. However, properties are not declared anywhere in the class and are accessed using the ```__set``` and ```__get``` magic methods of PHP. When commenting properties for PHPDoc, comment them at the top. Properties that are read-only (ones which are present in the ```__get``` method but are not there in the ```__set``` method) should be declared using ```@property-read``` annotation. For a read-write property, use a ```@property``` annotation. The following example shows the format about how to PHPDoc-comment a property for a class: 
+```
 /**
  * RectangleClass
  * Documentation comment for RectangleClass
@@ -125,8 +126,52 @@ In addition to the above rules, here are a few important points about documentat
  * @property-read float $Area Get the area of a rectangle ($fltVolume = $objRectangle->Area)
  * @property float $Length Set/Get the Length of a rectangle
  */
-```
+class Rectangle extends Shape {
+/** @var float Length of the Rectangle */
+protected $fltLength;
+/** @var float Area of the Rectangle */
+protected $fltArea;
 
+/**
+ * PHP __set magic method implementation
+ * @param string $strName Name of the property
+ * @param mixed $mixValue Value of the property
+ */
+public function __set($strName, $mixValue) {
+        switch ($strName) {
+                // some code
+                case 'Length': $this->fltLength = $mixValue;
+                // some code
+        }
+}
+
+/**
+ * PHP __get magic method implementation
+ * @param string $strName Name of the property
+ */
+public function __get($strName, $mixValue) {
+        switch ($strName) {
+                // some code
+                case 'Length': return $this->fltLength;
+                case 'Area': return $this->fltArea;
+                // some code
+        }
+}
+// Class ends
+}
+```
+* **Commenting Arrays**: PHP is very lenient when it comes to the type of data. This can be good but when trying to determine data type in code, this can get messy. Only the coder can be sure of what he was trying to do with an array. In addition to being very clear in code and following naming conventions, ensure that you have commented array well enough. Ensure that you have documented any array parameters well enough and have put comments inside the code where required. When you are sure about the contents of the first dimension of the array, instead of writing ```array``` in front of ```@var``` or ```@param```, use the data type of the entities in the first dimension of the array. An example should help you get started:
+```
+// Assume that we are declaring these variables inside a class (most QCubed code is OO)
+/** @var string[] An array of Names */
+protected $arrNames;
+/** @var QControl[] An array of controls */
+protected $arrControls;
+/** @var string[]|int[] An array of IDs which can be either strings or integers */
+protected $arrIds;
+/** @var array Contents of this array can be of mixed type */
+protected $arrRandomContents;
+```
 
 ## Javascript
 
