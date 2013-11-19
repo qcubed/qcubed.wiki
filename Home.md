@@ -1,4 +1,83 @@
+## Features
+### MVC Architecture
+
+QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) type PHP Development Framework, just like most other frameworks are. We tell you the best features of QCubed in all three aspects of MVC here.
+
+#### Database (Model)
+
+* Support for multiple databases - QCubed supports MySQL, PostgreSQL, Oracle, Microsoft SQL Server and more! You may also use multiple databases in a single QCubed based application.
+
+* Code Generation - QCubed can generate code for all your databases (and tables) and creates ORM classes.
+ORM Classes - QCubed turns your database structure into a ORM model in PHP helping you focus on things that matter more while keeping the redundant jobs easy.
+
+* ORM Relationships - QCubed's ORM classes take into account the foreign keys and reverse relationships to make it extremely easy to work with databases and avoid errors in code.
+
+* Caching Slow Query Results - QCubed supports caching query results to reduce database load for very expensive queries.
+
+* ObjectCaching - QCubed currently supports caching of single ORM objects using memcached for faster loads on single objects.
+
+* Flexible Querying - With QCubed, you can do most of the SQL job using the Code-Generated (or codegened) classes but writing your SQL is not prohibited by any means!
+
+* Automatic Form Creation - When QCubed runs the 'Code Generation', it also creates 'drafts' which act as forms which can be used to input data straightaway. No need to write code for inserting data in your webapp. You can use them as you wish - modified, or unmodified!
+
+* Dedicated Control Creation - You get a dedicated control for every single column of every single table of every database you added in your configuration file and ran codegen on! We call them Meta Controls. They are what make up the Drafts, actually!
+
+### Presentation (View)
+
+* QForm - QForms are used to create a new webpage using QCubed. They encompass both the view and controller parts of the MVC model.
+
+* HTML Templates - QCubed helps you keep the HTML code separate from the PHP code and saves you from confusion that the combination can create. With QForms, you write a class with PHP code determining what to do and leave the presentation on the template file.
+
+* Full support for jQueryUI - QCubed comes along with the latest version of jQueryUI available at the release time. The best thing is - you can manage your jQueryUI elements using PHP code.
+
+* Elements are individual Controls - All UI elements such as buttons, textboxes, radio buttons, checkboxes etc are treated as QControls and you can control the behavior and looks any way you want. You might even create your own control by combining them and optionally putting them in a QPanel.
+
+* DataGrids - QCubed has a special control called QDataGrid which takes displaying and filtering data in tabular format to a whole new level!
+
+### Actions and Events (Controller)
+
+* Event Driven Programming - QCubed is fully event driven. You can define each control (like buttons, textboxes, checkboxes etc) with its own set of events and actions.
+
+* Actions - QCubed supports single as well as multiple actions on every control. Actions are taken when an event is fired. Some of what are used frequently are QServerAction (does the job by reloading a page), QAjaxAction (does the job using Ajax) and QJavascriptAction (executes client side javascript).
+
+* Events - QForms, the main presentation class of QCubed supports events. You will be availed an impressive list of events e.g. Escape Key press, Enter key press, click, hover, mouse over, focus, blur and more. You can define an Event-Action pair on any QControl of your wish!
+
+* Full support for jQuery - QCubed comes with latest version of jQuery at the release time. So you can write jQuery code in your javascript files seamlessly.
+
+### Freedom to the developer
+
+* Code Customization - QCubed is fully customizable (since it is open source). You can change anything anywhere (they will get over-written though when you upgrade).
+
+* Extensible - QCubed is fully based on OOP. You are free to derive and extend every single class and customize it your needs, and as long as you place the code in a separate folder than the rest of the QCubed core code, they will not be overwritten on upgrades! This is the recommended way to stretch your arms.
+
+* Plugins - Think you made something good which can be shared with the world? Well, you can create plugins and help those who are in need without having to modify the core! It also helps you package a large web app based on QCubed into smaller modules and make them 'installable' really easily! Impressive, isn't it?
+
+* License - QCubed is released under MIT license. So forget your worries about using it in proprietary projects; we are not coming after you with a lawyer. :)
+
+### Security
+
+* XSS Protection - QCubed now comes with HTMLPurifier, one of the best HTML filtering libraries available to prevent Cross Site Scripting attacks. Just add a line to your code. Also, this feature can be enabled, disabled and customized as per wish.
+
+* Protection from SQL injection - Your site is protected from the  SQL injection attacks by default (as long as you stick with QQuery; for custom queries, you must take care of input). Work is underway to support parameterized queries.
+
+* Moving Server-side includes - QCubed allows you to move your includes directory to anywhere on the filesystem hence protecting your most valuable assets. Checking your server configuration manuals and taking wise decisions is up to you.
+
+* Protection for important scripts - You can control the CLI runtime access to sensitive parts of your application based on IP address ranges.
+
+### Scalability
+
+* FormState handling on databases - QCubed saves the 'state' of every page your users view. QCubed allows you to handle them (periodic garbage collection and storage) on databases allowing you to deploy two or more web servers serving the same application if the load is high.
+
+* Session handling on databases - PHP stores user session on local disk. This does not work well when you have more than one web server serving the same site. QCubed allows you to handle all the sessions on a central database of your choice which you are already using in the application. Make a table, tell the name to Qcubed and forget. Things will just work :)
+
+### Coding Experience and Support
+
+* Low Learning Curve - Code written in QCubed is easy to write, read and understand. Also, the way everything is structured takes full advantage of code completion features in all the popular IDEs (such as Eclipse, Netbeans, KDevelop, PHPStorm, Visual Studio etc).
+
+* Community Support - The QCubed community is there to help you with problems, anytime!
+
 ## Getting Started
+
 Some tutorials that will help you get started with QCubed:
 * [RAPID APPLICATION DEVELOPMENT WITH QCUBED - a step by step guide updated to version 2.2.0 (PDF)](http://digidownload.libero.it/magiainformatica/doc_qcubed/qcubed-quick-start-guide_v220.pdf) | [Code](http://digidownload.libero.it/magiainformatica/doc_qcubed/qcubed_quick_start_v220_source_chap02_08.zip) - courtesy of Gianni Rossini
 
