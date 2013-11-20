@@ -7,7 +7,7 @@ QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%
 
 * Support for multiple databases - QCubed supports MySQL, PostgreSQL, Oracle, Microsoft SQL Server and more! You may also use multiple databases in a single QCubed-based application.
 
-* Code Generation - QCubed can generate ORM classes for all of your databases (and tables).
+* [[Code Generation|Codegen]] - QCubed can generate ORM classes for all of your databases (and tables).
 
 * ORM Classes - QCubed turns your database structure into an ORM model in PHP helping you focus on things that matter more while keeping the redundant jobs easy.
 
