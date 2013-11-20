@@ -1,3 +1,4 @@
+![QCubed](http://qcu.be/sites/all/themes/qcubednew/images/QCubed.png)
 ## Features
 ### MVC Architecture
 
