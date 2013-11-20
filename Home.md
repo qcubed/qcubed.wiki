@@ -32,7 +32,7 @@ QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%
 
 * Full support for jQueryUI - QCubed comes along with the latest version of jQueryUI available at the release time. The best thing is - you can manage your jQueryUI widgets using PHP code since every jQueryUI widget has been made into a QControl.
 
-* Elements are individual Controls - All UI elements such as buttons, textboxes, radio buttons, checkboxes etc are treated as QControls and you can control the behavior and looks any way you want. You might even create your own control by combining them and optionally putting them in a QPanel.
+* Elements are individual Controls - All UI elements such as buttons, textboxes, radio buttons, checkboxes etc are treated as QControls and you can control the behavior and looks any way you want. You might even [[create your own control|Building a custom control]] by combining them and optionally putting them in a QPanel.
 
 * DataGrids - QCubed has a special control called QDataGrid which takes displaying and filtering data in tabular format to a whole new level!
 
