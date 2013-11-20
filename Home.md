@@ -91,6 +91,8 @@ Some tutorials that will help you get started with QCubed:
 
 * [[Building a custom control|Building a custom control]]
 
+* [Video Screencasts](http://qcu.be/content/video-screencasts)
+
 ## Examples Site
 
 The [QCubed Examples site](http://examples.qcu.be) is running all the examples for the most recent QCubed version.
