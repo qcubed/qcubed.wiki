@@ -93,6 +93,8 @@ Some tutorials that will help you get started with QCubed:
 
 * [Video Screencasts](http://qcu.be/content/video-screencasts)
 
+* [[Applying Styles|App Styling]]
+
 ## Examples Site
 
 The [QCubed Examples site](http://examples.qcu.be) is running all the examples for the most recent QCubed version.
