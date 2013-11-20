@@ -91,9 +91,12 @@ Some tutorials that will help you get started with QCubed:
 
 * [[Building a custom control|Building a custom control]]
 
+* [[Applying Styles|App Styling]]
+
+* Building a Wiki [[Part 1|Building a Wiki Part 1]] | [[Part 2|Building a Wiki Part 2]]
+
 * [Video Screencasts](http://qcu.be/content/video-screencasts)
 
-* [[Applying Styles|App Styling]]
 
 ## Examples Site
 
