@@ -325,6 +325,8 @@ if ($this->objWikiPage) {
 
 We now have a fully operational wiki!
 
+[See the full code](https://gist.github.com/scottux/7568579).
+
 In the next part:
 
 * Improve wiki formatting
