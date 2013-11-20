@@ -117,3 +117,9 @@ Update the [wiki](https://github.com/qcubed/framework/wiki) or fork the framewor
 >Wanted to drop a message in here thanking everyone for their efforts, we have a lot to iron out still, but we are definitely moving forward. With the transition to Github, we can return our focus to the framework itself rather than all the infrastructure around it. The community drives QCubed forward, and we thank you for your contributions.
 
 ## We are currently working to [migrate content](http://trac.qcu.be/projects/qcubed).
+
+## Developed with PHPStorm
+
+QCubed was selected by Jetbrains as one of the open source projects to receive a license for [PhpStorm](http://www.jetbrains.com/phpstorm/), an incredibly smart IDE for PHP applications. Since then most us, the core developers have been using the same to improve QCubed. Thanks to Jetbrains for supporting QCubed. This banner is here to show our support back towards PhpStorm (and Jetbrains) which helps us move the complex pieces of QCubed with ease so that the development continues.
+
+![PHPStorm IDE](http://trac.qcu.be/projects/qcubed/raw-attachment/wiki/PhpStorm/PhpStorm.png)
