@@ -48,7 +48,7 @@ QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%
 
 ### Freedom to the developer
 
-* Code Customization - QCubed is meant to be built upon and modified.
+* Code Customization - QCubed is meant to be built upon and modified. For instance, you could choose to go with a [[front-controller pattern|Front Controller Pattern]].
 
 * Extensible - QCubed is fully based on OOP. You are free to derive and extend every single class and customize it your needs, and as long as you place the code in a separate folder than the rest of the QCubed core code, they will not be overwritten on upgrades! This is the recommended way to stretch your arms.
 
