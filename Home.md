@@ -60,7 +60,7 @@ QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%
 
 * XSS Protection - QCubed now comes with HTMLPurifier, one of the best HTML filtering libraries available to prevent Cross Site Scripting attacks. Just add a line to your code, this feature can be enabled, disabled and customized as per wish.
 
-* Protection from SQL injection - Your site is protected from SQL injection attacks by default (as long as you stick with QQueries; for custom queries, you must take care of input). Work is underway to support parameterized queries.
+* [[Protection from SQL injection|SQL Injection]] - Your site is protected from SQL injection attacks by default (as long as you stick with QQueries; for custom queries, you must take care of input). Work is underway to support parameterized queries.
 
 * Moving Server-side includes - QCubed allows you to move your includes directory to anywhere on the filesystem hence protecting your most valuable assets.
 
