@@ -76,7 +76,7 @@ QCubed is an [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2
 
 * Low Learning Curve - Code written in QCubed is easy to write, read and understand. Also, the way everything is structured takes full advantage of code completion features in all the popular IDEs (such as Eclipse, Netbeans, KDevelop, PHPStorm, Visual Studio, etc).
 
-* Community Support - The QCubed community is there to help you with problems, anytime!
+* [Community Support ](https://github.com/organizations/qcubed/teams/235645)- The QCubed community is there to help you with problems, anytime!
 
 * [Documentation](http://api.qcu.be/) - The framework API documentation is available online and can be generated locally, and is constantly improving. Even generated code functions come complete with PHPDoc comment blocks.
 
