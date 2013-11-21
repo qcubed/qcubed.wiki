@@ -2,7 +2,7 @@
 ## Features
 ### MVC Architecture
 
-QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) type PHP Development Framework, just like most other frameworks are. We tell you the best features of QCubed in all three aspects of MVC here.
+QCubed is an [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) style PHP Development Framework. QCubed accomplishes this through some unique concepts, as described below.
 
 #### Database (Model)
 
@@ -58,7 +58,7 @@ QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%
 
 ### Security
 
-* XSS Protection - QCubed now comes with HTMLPurifier, one of the best HTML filtering libraries available to prevent Cross Site Scripting attacks. Just add a line to your code, this feature can be enabled, disabled and customized as per wish.
+* XSS Protection - QCubed now comes with [HTMLPurifier](http://htmlpurifier.org/), one of the best HTML filtering libraries available to prevent Cross Site Scripting attacks. Just add a line to your code. This feature can be enabled, disabled and customized as you wish.
 
 * [[Protection from SQL injection|SQL Injection]] - Your site is protected from SQL injection attacks by default (as long as you stick with QQueries; for custom queries, you must take care of input). Work is underway to support parameterized queries.
 
@@ -68,7 +68,7 @@ QCubed is a [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%
 
 ### Scalability
 
-* FormState handling on databases - QCubed saves the 'state' of every page your users view. QCubed allows you to handle them (periodic garbage collection and storage) in a database, thus enabling you to deploy two or more web servers serving the same application if the load is high.
+* FormState handling on databases - QCubed saves the 'state' of every page your users view. QCubed allows you to handle them (through periodic garbage collection and storage) in a database, thus enabling you to deploy two or more web servers serving the same application if the load is high.
 
 * Session handling on databases - PHP stores user sessions on local disk. This does not work well when you have more than one web server serving the same site. QCubed allows you to handle all the sessions on a central database of your choice which you are already using in the application. It's as simple as defining a table and enabling it in the QCubed configuration.
 
@@ -87,11 +87,13 @@ Some tutorials that will help you get started with QCubed:
 
 * [QCubed Quickstart Guide for Qcubed Old Version 1.0 (PDF)](http://www.qcu.be/files/qcubed_quickstart_v1_0_rev_c_0.pdf) Dated, but useful.
 
-* [[Using a Front Controller pattern|Front Controller Pattern]]
+* [[Applying Styles|App Styling]]
 
 * [[Building a custom control|Building a custom control]]
 
-* [[Applying Styles|App Styling]]
+* [[Using a Front Controller pattern|Front Controller Pattern]]
+
+* [[Create a Login System]]
 
 * Building a Wiki [[Part 1|Building a Wiki Part 1]] | [[Part 2|Building a Wiki Part 2]]
 
@@ -124,10 +126,10 @@ Update the [wiki](https://github.com/qcubed/framework/wiki) or fork the framewor
 
 >Wanted to drop a message in here thanking everyone for their efforts, we have a lot to iron out still, but we are definitely moving forward. With the transition to Github, we can return our focus to the framework itself rather than all the infrastructure around it. The community drives QCubed forward, and we thank you for your contributions.
 
-## We are currently working to [migrate content](http://trac.qcu.be/projects/qcubed).
-
 ## Developed with PHPStorm
 
 QCubed was selected by Jetbrains as one of the open source projects to receive a license for [PhpStorm](http://www.jetbrains.com/phpstorm/), an incredibly smart IDE for PHP applications. Since then most us, the core developers have been using the same to improve QCubed. Thanks to Jetbrains for supporting QCubed. This banner is here to show our support back towards PhpStorm (and Jetbrains) which helps us move the complex pieces of QCubed with ease so that the development continues.
 
 ![PHPStorm IDE](http://trac.qcu.be/projects/qcubed/raw-attachment/wiki/PhpStorm/PhpStorm.png)
+
+## We are still currently working to [migrate content](http://trac.qcu.be/projects/qcubed).
