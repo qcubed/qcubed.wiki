@@ -78,6 +78,8 @@ QCubed is an [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2
 
 * Community Support - The QCubed community is there to help you with problems, anytime!
 
+* [Documentation](http://api.qcu.be/) - The framework API documentation is available online and can be generated locally, and is constantly improving. Even generated code functions come complete with PHPDoc comment blocks.
+
 ## Getting Started
 
 Some tutorials that will help you get started with QCubed:
