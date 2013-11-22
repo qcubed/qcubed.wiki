@@ -23,7 +23,7 @@ After we have created the table in our database, we can let QCubed perform code 
 
 ## Creating our wiki page
 
-Our wiki will consist of a single PHP script, which will handle all functionality of displaying and editing the wiki page. let's create this basic page called "wiki.php" and it's template: "wiki.tpl.php"
+Our wiki will consist of a single PHP script, which will handle all functionality of displaying and editing the wiki page. Let's create this basic page called "wiki.php" and its template: "wiki.tpl.php"
 
 **wiki.php**:
 
@@ -91,7 +91,7 @@ The first time a QCubed PHP script is loaded, it will call the `Form_Create()` f
 Let's break down this single line:
 * Page is an object which is created by QCubed during code generation. 
 * `LoadByTitle()` is a static function created by QCubed during code generation. The function takes one parameter (the page title) and will return a Page object, which will contain the contents of the database record. 
-* QApplication::QueryString() is an array in which QCubed has stored all $_GET[] and $_POST[] parameters that were used to access the PHP script
+* `QApplication::QueryString()` is an array in which QCubed has stored all `$_GET[]` and `$_POST[]` parameters that were used to access the PHP script.
 
 After this line of code is executed, the `$objWikiPage` member variable will contain a page object. If the page object cannot be found (which will be the case in our situation, since we have no contents in our Wiki yet), the page object will be "null".
 
