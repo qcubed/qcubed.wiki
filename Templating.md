@@ -35,7 +35,7 @@ Passing a second parameter to the `Run()` method, `Example::Run('Example','/view
 
 ### RenderBegin and RenderEnd
 
-The two methods RenderBegin() and RenderEnd() delineate the part of the template where the QForm takes over, this is equivalent to `<form></form>' and controls must be rendered within the invocation of these methods.
+The two methods RenderBegin() and RenderEnd() delineate the part of the template where the QForm takes over, this is equivalent to `<form></form>` and controls must be rendered within the invocation of these methods.
 
 ### Adding controls
 
