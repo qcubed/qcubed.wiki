@@ -28,7 +28,7 @@ QCubed is an [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2
 
 * [[QForm]] - QForms are used to create a new webpage/webapp using QCubed. They encompass both the view and controller parts of the MVC model.
 
-* HTML Templates - QCubed helps you keep the HTML code separate from the PHP code and saves you from confusion that the combination can create. With QForms, you write a class with PHP code determining what to do and leave the presentation on the template file.
+* [[HTML Templates|Templating]] - QCubed helps you keep the HTML code separate from the PHP code and saves you from confusion that the combination can create. With QForms, you write a class with PHP code determining what to do and leave the presentation on the template file.
 
 * Full support for jQueryUI - QCubed comes along with the latest version of jQueryUI available at the release time. The best thing is - you can manage your jQueryUI widgets using PHP code since every jQueryUI widget has been made into a QControl.
 
