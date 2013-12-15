@@ -91,6 +91,8 @@ Some tutorials that will help you get started with QCubed:
 
  * [v1.0 (PDF)](http://www.qcu.be/files/qcubed_quickstart_v1_0_rev_c_0.pdf) Very dated, but still useful.
 
+* [[Templating]]
+
 * [[Applying Styles|App Styling]]
 
 * [[Building a custom control|Building a custom control]]
