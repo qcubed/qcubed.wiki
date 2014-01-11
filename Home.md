@@ -4,6 +4,10 @@
 
 QCubed is an [MVC (Model View Controller)](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) style PHP Development Framework. QCubed accomplishes this through some unique concepts, as described below.
 
+### Platform
+
+QCubed, as of now needs PHP version 5.2 or higher to run. For the model part, it requires the related PHP DB extensions (php-pgsql, php-mysqli etc) to work. For the code generation to work, QCubed requires that XML extensions be present [XMLReader](http://in3.php.net/xmlreader) seems to work fine.
+
 #### Database (Model)
 
 * Support for multiple databases - QCubed supports MySQL, PostgreSQL, Oracle, Microsoft SQL Server and more! You may also use multiple databases in a single QCubed-based application.
