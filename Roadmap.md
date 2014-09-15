@@ -21,7 +21,7 @@ The main goals of current QCubed development:
  1. Improve documentation (API-doc, examples, wiki and tutorials).
  2. Localize documentation to popular languages [the UN languages reference can be a good starting point](http://www.un.org/en/aboutun/languages.shtml)
  3. Add more plugins for popular functionality like menu, social buttons, etc.
- 4. Provide a way to use QCubed as a tool to develop plugins/extensions to some top PHP-based CMS systems, like Wordpress, Drupal, Joomla, phpBB, etc.
+ 4. Provide a way to use QCubed as a tool to develop plugins/extensions to some top PHP-based CMS systems, like Wordpress, Drupal (see the https://github.com/qcubed/qdrupal), Joomla, phpBB, etc.
 3. Enhance the development infrastructure.
  1. Improve all levels of testing to ensure stability.
  2. Split the framework into parts like QORM, QFramework, QControls/QForms, etc.
