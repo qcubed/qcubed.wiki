@@ -90,6 +90,7 @@ in the following order:
 3. Replace `MetaAddColumn` with `AddConnectedColumn`
 4. Replace `MetaAddEditLinkColumn` with `AddEditLinkColumn`
 5. Replace `MetaAddEditProxyColumn` with `AddEditProxyColumn`
+6. Replace `MetaDataBinder` with `ConnectorDataBinder`
 
 ## Problems?
 
