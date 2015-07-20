@@ -9,7 +9,7 @@ Historically, a QCubed application was not particularly fast, but was "fast enou
 ### CRUD (CReate, Update, Delete)
 To accomplish rapid application development, QCubed starts by generating a complete web site starting from a SQL database schema. List forms are generated for each table to display summary information for all the records in a table, and edit forms are created to edit individual records, or create new ones. 
 
-See Code Generation for more details.
+See [[Code Generation|Architecture-codegen]] for more details.
 
 ### ORM (Object Relational Model)
 The code generation process will also generate PHP objects that mirror to some extent the data in the SQL database.
