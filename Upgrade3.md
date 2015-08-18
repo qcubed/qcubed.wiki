@@ -18,7 +18,7 @@ A good portion of your upgrade work will be to move files from the old structure
 
 ## Getting Started
 
-See the [Installation Instructions](/qcubed/framework/blob/alpha-3.0/INSTALL.md) to setup your initial directory structure.
+See the [Installation Instructions](/qcubed/framework/blob/beta-3.0/INSTALL.md) to setup your initial directory structure.
 
 ## Codegen
 
