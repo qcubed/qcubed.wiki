@@ -1,4 +1,9 @@
-**Work in progress.**
+[Slack](http://slack.com) is a team messaging system and are quite popular among companies, especially because they allow you to use the service for free (of course with some restrictions). One of the best features of Slack is their easy-to-use-and-understand API.
+
+Using Slack API, you can programmatically send error messages to a person or a channel (channels are like group; search their documentation to understand more). To use this feature, you should have a slack team and have the permission to add integrations. You should read the documents for [Introduction to messaging](https://api.slack.com/docs/messages) and [Incoming Webhooks](https://api.slack.com/incoming-webhooks) *after using Slack for sometime (to make sure that you understand well enough how the service works)*. Then you can head to [Add Custom Integration](https://my.slack.com/apps/build/custom-integration) and select the **Incoming WebHooks** and follow the procedure to create a new webhook integration. Once the process is complete, you should have a **_WebHook URL_**.
+
+Now, go to your `vendor/qcubed/framework/assets/php/` directory inside your installation. Create a new file named `error_page_slack.php` and paste the code below. _Do not forget to replace the WebHook URL (mentioned as `'https://hooks.slack.com/services/XXXXXXXXX/YYYYYYYYY/ZZZZZZZZZZZZZZZZZZZZZZZZ'`) with the WebHook URL Slack gave you while creating the integration. Remember that the code below will post to the `errors` channel, so you must have a channel with that name (or you can change the channel name in the file content shown here).
+
 ```
 <?php
 	/*
@@ -93,3 +98,11 @@ An Error occurred
 </html>
 
 ```
+
+Once you are done, go to your `configuration.inc.php` and change the definition of the `ERROR_PAGE_PATH` named constant by changing it to: `define('ERROR_PAGE_PATH', __PHP_ASSETS__ . '/error_page.php');`.
+
+Now, when an exception is thrown which can be handled by QCubed (a `QCallerException`, for example), then you will receive a well formatted error message in Slack! 
+
+That makes sure you do not have to keep track of error log files and you get to know as and when an error occurs (live reporting) and have a team handle them efficiently! 
+
+Hope this helped!
